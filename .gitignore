@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+build/2-anim-files/*
+build/3-canvas-images/*
+build/4-metadata/*
+build/5-final-project-data/*
+!build/**/.gitkeep
