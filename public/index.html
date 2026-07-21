@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diener Mint project manager: review, build, and deploy NFT projects.">
+    <title>Diener Mint | Project Manager</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container fadeIn">
+    <h1 class="mt-4 mb-3">Project Management Tool</h1>
+    <p>One-stop review and build for the current NFT project. Confirm every field
+       below, verify the deterministic randomness in the preview, and only then build.</p>
+
+    <div class="row" id="project-view">
+
+        <!-- Left column: preview and controls -->
+        <div class="col-5">
+            <div class="row panel text-center justify-content-center">
+                <div>Current Project</div>
+                <iframe id="preview-frame" src="/iframe?hash=7777777777777777" title="project preview"></iframe>
+                <div class="info-label">Current hash</div>
+                <div id="hash-display" class="info-value">7777777777777777</div>
+                <div class="mt-3">
+                    <button id="keep-hash" class="btn btn-outline-light btn-sm">Keep Hash</button>
+                    <button id="new-hash" class="btn btn-outline-light btn-sm">New Hash</button>
+                </div>
+            </div>
+
+            <div class="row panel text-center justify-content-center">
+                <div id="build-warning">Build carefully. Review everything on this page and
+                only press this button when you are 100 percent satisfied with all of the
+                info and ready to deploy. Once pressed, it builds all animations, images,
+                and metadata, pins everything to IPFS, deploys the contract, and generates
+                the final scripts.</div>
+                <div class="mt-3">
+                    <button id="build-sequence-button" class="btn btn-warning">Build</button>
+                </div>
+                <div id="build-status" class="info-value mt-2"></div>
+            </div>
+        </div>
+
+        <!-- Right column: project info for review -->
+        <div class="col-6 offset-1">
+            <div class="row panel">
+                <div class="info-label">Project name</div>
+                <div id="project-name-holder" class="info-value"></div>
+                <div class="info-label">Description</div>
+                <div id="project-description-holder" class="info-value"></div>
+                <div class="info-label">Artist</div>
+                <div id="artist-name-holder" class="info-value"></div>
+                <div class="info-label">Editions</div>
+                <div id="editions-holder" class="info-value"></div>
+                <div class="info-label">Price (POL)</div>
+                <div id="price-holder" class="info-value"></div>
+                <div class="info-label">Royalty (basis points)</div>
+                <div id="royalty-holder" class="info-value"></div>
+                <div class="info-label">Payout wallet</div>
+                <div id="payout-wallet-holder" class="info-value"></div>
+                <div class="info-label">Release date</div>
+                <div id="release-date-holder" class="info-value"></div>
+                <div class="info-label">Website</div>
+                <div id="website-holder" class="info-value"></div>
+            </div>
+        </div>
+    </div>
+
+    <p class="mt-4 mb-5">If this page sits untouched for a month and you return to it,
+       everything above should tell you exactly where the project stands.</p>
+</div>
+<script src="js/index.js"></script>
+</body>
+</html>
